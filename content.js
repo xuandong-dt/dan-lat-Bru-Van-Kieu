@@ -7,15 +7,16 @@ window.Content = (() => {
   const paras = s => String(s || "").split(/\n\s*\n/).map(p => p.trim()).filter(Boolean).map(p => `<p>${md(p).replace(/\n/g, "<br>")}</p>`).join("");
 
   const SCHEMA = [
+    { sec: "Chung: tên trang, menu, nút", fields: [["site_name", "Tên trang (góc trái thanh menu và tab trình duyệt)"], ["nav_home", "Menu: Trang chủ"], ["nav_3d", "Menu: Phòng trưng bày 3D"], ["nav_baoton", "Menu: Gìn giữ và phát huy"], ["btn_3d", "Nút thứ nhất ở trang chủ"], ["btn_baoton", "Nút thứ hai ở trang chủ"]] },
     { sec: "Trang chủ: phần đầu", fields: [["hero_title", "Tiêu đề lớn"], ["hero_text", "Lời giới thiệu", "text"]] },
     { sec: "Trang chủ: Người Bru-Vân Kiều", fields: [["people_title", "Tiêu đề"], ["figs", "Các con số nổi bật", "list", [["num", "Con số"], ["label", "Chú thích"]]], ["people_text", "Đoạn văn", "text"]] },
     { sec: "Trang chủ: Nét đẹp văn hóa", fields: [["culture_title", "Tiêu đề"], ["culture", "Các thẻ", "list", [["title", "Tiêu đề thẻ"], ["text", "Nội dung", "text"]]]] },
     { sec: "Trang chủ: Nghề đan lát", fields: [["craft_title", "Tiêu đề"], ["craft_text", "Đoạn văn", "text"], ["steps", "Các bước đan", "list", [["title", "Tên bước"], ["text", "Mô tả", "text"]]], ["weave_title", "Tiêu đề phần kiểu đan"], ["weaves", "Bốn kiểu đan (hình vẽ cố định)", "fixed", [["name", "Tên kiểu đan"], ["desc", "Chú thích"]]]] },
-    { sec: "Trang chủ: Các món đồ đan", fields: [["products_title", "Tiêu đề"], ["products", "Bảng các món", "list", [["name", "Tên gọi"], ["use", "Là gì, dùng để làm gì", "text"]]], ["products_note", "Ghi chú dưới bảng", "text"]] },
+    { sec: "Trang chủ: Các món đồ đan", fields: [["products_title", "Tiêu đề"], ["products_h1", "Tên cột 1 của bảng"], ["products_h2", "Tên cột 2 của bảng"], ["products", "Bảng các món", "list", [["name", "Tên gọi"], ["use", "Là gì, dùng để làm gì", "text"]]], ["products_note", "Ghi chú dưới bảng", "text"]] },
     { sec: "Trang chủ: Vì sao cần gìn giữ", fields: [["why_title", "Tiêu đề"], ["why_text", "Đoạn văn", "text"], ["income_title", "Tiêu đề biểu đồ"], ["income", "Các thanh so sánh", "list", [["label", "Tên"], ["value", "Số liệu"], ["pct", "Độ dài thanh (0 đến 100)"]]], ["income_note", "Ghi chú", "text"]] },
     { sec: "Phòng trưng bày 3D", note: "Có 10 bước cố định vì mỗi bục gắn với một mô hình 3D. Nếu đổi tên một món, nhớ đổi ô Nhóm của ảnh, video cho trùng tên mới.", fields: [["stations", "Các bước tham quan", "fixed", [["name", "Tên trên thanh bước"], ["sub", "Dòng phụ"], ["title", "Tiêu đề thẻ (để trống thì dùng tên)"], ["text", "Thuyết minh", "text"], ["note", "Ghi chú nhỏ", "text"]]]] },
     { sec: "Trang Gìn giữ và phát huy", fields: [["baoton_title", "Tiêu đề"], ["baoton_text", "Lời giới thiệu", "text"]] },
-    { sec: "Chân trang", fields: [["project_title", "Tiêu đề"], ["project_text", "Thông tin dự án (trường, nhóm, giáo viên hướng dẫn…)", "text"], ["sources", "Tư liệu tham khảo", "list", [["title", "Tên bài"], ["url", "Link (https://…)"]]]] }
+    { sec: "Chân trang", fields: [["project_title", "Tiêu đề"], ["project_text", "Thông tin dự án (trường, nhóm, giáo viên hướng dẫn…)", "text"], ["sources_title", "Tiêu đề danh sách tư liệu"], ["sources", "Tư liệu tham khảo", "list", [["title", "Tên bài"], ["url", "Link (https://…)"]]]] }
   ];
 
   const LISTS = {
@@ -34,10 +35,20 @@ window.Content = (() => {
     root.querySelectorAll("[data-k]").forEach(el => el.textContent = c[el.dataset.k] ?? "");
     root.querySelectorAll("[data-kp]").forEach(el => el.innerHTML = paras(c[el.dataset.kp]));
     root.querySelectorAll("[data-list]").forEach(el => { const k = el.dataset.list, a = Array.isArray(c[k]) ? c[k] : []; el.innerHTML = a.map(LISTS[k]).join(""); });
+    if (c.site_name && root === document && document.querySelector("nav.top")) document.title = document.title.includes("Quản lý") ? "Quản lý nội dung · " + c.site_name : c.site_name;
     root.querySelectorAll("[data-hide-empty]").forEach(el => el.hidden = !String(c[el.dataset.hideEmpty] || "").trim());
   }
 
   const DEFAULTS = {
+    "site_name": "Đan lát Bru-Vân Kiều",
+    "nav_home": "Trang chủ",
+    "nav_3d": "Phòng trưng bày 3D",
+    "nav_baoton": "Gìn giữ và phát huy",
+    "btn_3d": "Vào phòng trưng bày 3D",
+    "btn_baoton": "Hoạt động gìn giữ",
+    "products_h1": "Tên gọi",
+    "products_h2": "Là gì, dùng để làm gì",
+    "sources_title": "Tư liệu tham khảo",
     "hero_title": "Giữ lấy nghề đan của người Bru-Vân Kiều",
     "hero_text": "Trang tư liệu của dự án nghiên cứu khoa học do học sinh Trường THPT A Túc thực hiện. Ở đây chúng em giới thiệu nét đẹp văn hóa của đồng bào và những món đồ đan bằng mây, tre đã gắn với đời sống bản làng dưới chân Trường Sơn.",
     "people_title": "Người Bru-Vân Kiều",

@@ -12,10 +12,10 @@
 </head>
 <body>
 <nav class="top" aria-label="Các trang"><div class="wrap">
-  <a class="brand" href="#trang-chu">Đan lát Bru-Vân Kiều</a>
-  <a class="tab" href="#trang-chu" data-p="trang-chu">Trang chủ</a>
-  <a class="tab" href="#san-pham" data-p="san-pham">Phòng trưng bày 3D</a>
-  <a class="tab" href="#bao-ton" data-p="bao-ton">Gìn giữ và phát huy</a>
+  <a class="brand" href="#trang-chu" data-k="site_name">Đan lát Bru-Vân Kiều</a>
+  <a class="tab" href="#trang-chu" data-p="trang-chu" data-k="nav_home">Trang chủ</a>
+  <a class="tab" href="#san-pham" data-p="san-pham" data-k="nav_3d">Phòng trưng bày 3D</a>
+  <a class="tab" href="#bao-ton" data-p="bao-ton" data-k="nav_baoton">Gìn giữ và phát huy</a>
 </div></nav>
 
 <main>
@@ -25,7 +25,7 @@
     <div>
       <h1 data-k="hero_title"></h1>
       <div data-kp="hero_text"></div>
-      <div class="btns"><a class="btn" href="#san-pham">Vào phòng trưng bày 3D</a><a class="btn ghost" href="#bao-ton">Hoạt động gìn giữ</a></div>
+      <div class="btns"><a class="btn" href="#san-pham" data-k="btn_3d">Vào phòng trưng bày 3D</a><a class="btn ghost" href="#bao-ton" data-k="btn_baoton">Hoạt động gìn giữ</a></div>
     </div>
     <div class="fig" aria-hidden="true">
       <svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMax slice">
@@ -98,7 +98,7 @@
   <section class="band"><div class="wrap">
     <h2 data-k="products_title"></h2>
     <div class="tbl"><table>
-      <thead><tr><th>Tên gọi</th><th>Là gì, dùng để làm gì</th></tr></thead>
+      <thead><tr><th data-k="products_h1">Tên gọi</th><th data-k="products_h2">Là gì, dùng để làm gì</th></tr></thead>
       <tbody data-list="products"></tbody>
     </table></div>
     <div class="note" style="margin-top:10px" data-kp="products_note"></div>
@@ -139,7 +139,7 @@
     <p><a href="quan-tri.html">Quản lý nội dung</a></p>
   </div>
   <div>
-    <b>Tư liệu tham khảo</b>
+    <b data-k="sources_title">Tư liệu tham khảo</b>
     <ul data-list="sources"></ul>
   </div>
 </div></footer>

@@ -12,7 +12,7 @@
 </head>
 <body>
 <nav class="top"><div class="wrap">
-  <a class="brand" href="./">Đan lát Bru-Vân Kiều</a>
+  <a class="brand" href="./" data-k="site_name">Đan lát Bru-Vân Kiều</a>
   <a class="tab" href="./#san-pham">Xem phòng 3D</a>
   <a class="tab" href="./#bao-ton">Xem trang Gìn giữ</a>
 </div></nav>
@@ -89,6 +89,7 @@ const json = () => JSON.stringify({ content, items }, null, 2);
 const save = () => { try { localStorage.setItem(KEY, json()); } catch (e) {} };
 
 const renderList = () => {
+  try { document.querySelectorAll("nav [data-k]").forEach(el => el.textContent = content[el.dataset.k] || el.textContent); } catch (e) {}
   const list = items.map((x, i) => [x, i]).filter(([x]) => x.page === pg);
   $("alist").innerHTML = list.length ? list.map(([x, i], n) => `<div class="arow"><div><b>${esc(x.title || "(chưa có tiêu đề)")}</b><small>${esc(KIND[x.kind] || "Tư liệu")}${x.tag ? " · " + esc(x.tag) : ""}</small></div>
     <div class="own"><button class="btn small ghost" data-edit="${i}">Sửa</button><button class="btn small ghost" data-up="${i}" ${n === 0 ? "disabled" : ""} aria-label="Đưa lên">↑</button><button class="btn small ghost" data-down="${i}" ${n === list.length - 1 ? "disabled" : ""} aria-label="Đưa xuống">↓</button><button class="btn small ghost" data-del="${i}">Xóa</button></div></div>`).join("")
