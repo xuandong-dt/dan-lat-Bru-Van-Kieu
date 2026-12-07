@@ -145,12 +145,12 @@
       {
         "name": "Giới thiệu",
         "sub": "",
-        "title": "Phòng trưng bày đan lát Bru-Vân Kiều",
-        "text": "Gian nhà sàn này bày tám món đồ đan quen thuộc của đồng bào Bru-Vân Kiều. Bấm Tiếp theo để đi lần lượt, bấm vào từng bục hoặc chấm trên bản đồ để đến thẳng món đồ. Kéo chuột (hoặc vuốt) để xoay quanh hiện vật.",
+        "title": "Phòng trưng bày các sản phẩm đan lát của người đồng bào Bru-Vân Kiều",
+        "text": "Gian nhà sàn này các món đồ đan quen thuộc của người đồng bào Bru-Vân Kiều. Bấm Tiếp theo để đi lần lượt, bấm vào từng bục hoặc chấm trên bản đồ để đến thẳng món đồ. Kéo chuột (hoặc vuốt) để xoay quanh hiện vật.",
         "note": "Mô hình 3D chỉ mô phỏng dáng chung. Ảnh và video thật nằm trong thẻ của từng món."
       },
       {
-        "name": "A chọi",
+        "name": "A chói",
         "sub": "Gùi đeo vai",
         "title": "",
         "text": "Gùi thân trụ, thành thẳng và cao, đáy thấp. Đế làm bằng mây, đan hình hoa thị; thân đan bằng nan cật cây lùng theo kiểu lóng mốt kết hợp lóng tư. Đan xong, gùi được hơ trên bếp lửa cho bền. Dùng khi thu hoạch lúa, đựng măng, rau rừng.",
@@ -171,7 +171,7 @@
         "note": ""
       },
       {
-        "name": "Pa điền xang",
+        "name": "Pa điền",
         "sub": "Mâm mây",
         "title": "",
         "text": "Mâm đan bằng mây để dọn cơm. Đan một chiếc mất nhiều ngày, chưa kể thời gian vào rừng lấy mây. Kiểu đan chữ V khó nhất nhưng làm mâm chắc hơn.",
@@ -209,7 +209,7 @@
         "name": "Kết luận",
         "sub": "",
         "title": "Giữ lấy nghề đan",
-        "text": "Mỗi món đồ là kinh nghiệm chọn mây, vót nan, đan đế của nhiều thế hệ. Khi đồ nhựa thay dần đồ đan, việc ghi lại và giới thiệu những món đồ này là một cách để nghề còn được nhớ đến.",
+        "text": "Mỗi món đồ là kinh nghiệm chọn nguyên liệu (mây, tre), vót nan, đan đế của nhiều thế hệ. Khi đồ nhựa thay dần đồ đan, việc ghi lại và giới thiệu những món đồ này là một cách để nghề còn được nhớ đến.",
         "note": ""
       }
     ],
