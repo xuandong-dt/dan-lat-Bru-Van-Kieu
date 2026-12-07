@@ -96,20 +96,20 @@
         "use": "Gùi thân trụ, thành cao, đan lóng mốt kết hợp lóng tư. Dùng khi thu hoạch lúa, đựng măng, rau rừng."
       },
       {
-        "name": "Sang",
+        "name": "Xang",
         "use": "Gùi thành cao có bốn chân, khúc giữa đan mắt cáo. Chở củi, ngô, sắn, gùi nước đựng trong vỏ bầu khô."
       },
       {
-        "name": "A dăng",
-        "use": "Gùi nhỏ."
+        "name": "Saro",
+        "use": "Gùi nhỏ, gọn, nhẹ, thường dùng đựng thóc giống và những thứ lặt vặt khác."
       },
       {
         "name": "Pa điền xang",
-        "use": "Mâm mây để dọn cơm."
+        "use": "Mâm (mây, tre) để dọn cơm."
       },
       {
         "name": "Ưk khău",
-        "use": "Đồ đựng xôi."
+        "use": "Giỏ đan có nắp để đựng xôi, giữ cơm dẻo và ấm. Giỏ được chế tác hoàn toàn từ các loại cây mây, tre, nứa hoặc lùng lấy trên rừng, qua bàn tay chẻ nan và đan lát tỉ mỉ của các nghệ nhân trong bản."
       },
       {
         "name": "A đư",
@@ -117,14 +117,14 @@
       },
       {
         "name": "Tà ving",
-        "use": "Sàng, nia."
+        "use": "Là chiếc mẹt đan bằng mây tre dùng để sàng, sảy nông sản truyền thống của người Bru - Vân Kiều"
       },
       {
-        "name": "A điền",
-        "use": "Hộp đựng cơm mang theo khi đi rừng."
+        "name": "Giỏ trang trí, đựng quà, đồ lưu niệm,...",
+        "use": "Có thể xem như là một trong những sản phẩm mới mà nhóm muốn đề xuất để người làm nghề đan lát ở các thôn bản vùng Lìa thực hiện nhằm đa dạng hóa sản phẩm của mình và cũng như là có 1 số sản phẩm phù hợp với xu thế thời đại."
       }
     ],
-    "products_note": "Tên gọi ghi theo các bài báo đã dẫn ở cuối trang. Cách viết có thể khác nhau giữa các bản, nhóm sẽ đối chiếu lại khi phỏng vấn nghệ nhân.",
+    "products_note": "Cách viết, cách gọi tên có thể khác nhau giữa các thôn bản, địa phương, nhóm sẽ đối chiếu lại khi có phản ánh xây dựng từ người xem.",
     "why_title": "Vì sao nghề cần được gìn giữ?",
     "why_text": "Đồ nhựa, mâm nhôm, nồi cơm điện đã thay dần đồ đan. Đan mất nhiều công mà thu nhập thấp, không đều nên người trẻ ít ai muốn học. Có người theo học được một thời gian rồi bỏ. (Ông Côn Mơi - người làm nghề cho biết)",
     "income_title": "Thu nhập một ngày công",
@@ -272,6 +272,14 @@
       "title": "Hoạt động giao lưu, trải nghiệm nghề đan lát trong buổi sinh hoạt dưới cờ",
       "url": "https://photos.app.goo.gl/kyCMsnKjZMv2X9c89",
       "cover": "https://photos.app.goo.gl/onqAnPnoZqydtntX6"
+    },
+    {
+      "id": "tmxczavhw",
+      "page": "san-pham",
+      "kind": "photo",
+      "tag": "A chọi",
+      "title": "A chọi và các sản phẩm đan lát khác do ông Côn Mơi tạo nên",
+      "url": "https://photos.app.goo.gl/Q8WWbtLk59eSWmAC7"
     }
   ]
 }
