@@ -125,8 +125,8 @@
       }
     ],
     "products_note": "Tên gọi ghi theo các bài báo đã dẫn ở cuối trang. Cách viết có thể khác nhau giữa các bản, nhóm sẽ đối chiếu lại khi phỏng vấn nghệ nhân.",
-    "why_title": "Vì sao nghề cần được gìn giữ",
-    "why_text": "Đồ nhựa, mâm nhôm, nồi cơm điện đã thay dần đồ đan. Đan mất nhiều công mà thu nhập thấp, nên người trẻ ít ai muốn học. Báo Sài Gòn Giải Phóng kể về ông Lê Hồng Na ở bản Cây Cà, xã Trường Sơn: có người theo học được một tuần rồi bỏ, các con gái ông cũng chọn đi làm thuê.",
+    "why_title": "Vì sao nghề cần được gìn giữ?",
+    "why_text": "Đồ nhựa, mâm nhôm, nồi cơm điện đã thay dần đồ đan. Đan mất nhiều công mà thu nhập thấp, không đều nên người trẻ ít ai muốn học. Có người theo học được một thời gian rồi bỏ. (Ông Côn Mơi - người làm nghề cho biết)",
     "income_title": "Thu nhập một ngày công",
     "income": [
       {
@@ -150,59 +150,59 @@
         "note": "Mô hình 3D chỉ mô phỏng dáng chung. Ảnh và video thật nằm trong thẻ của từng món."
       },
       {
-        "name": "A chói",
+        "name": "A chọi",
         "sub": "Gùi đeo vai",
         "title": "",
         "text": "Gùi thân trụ, thành thẳng và cao, đáy thấp. Đế làm bằng mây, đan hình hoa thị; thân đan bằng nan cật cây lùng theo kiểu lóng mốt kết hợp lóng tư. Đan xong, gùi được hơ trên bếp lửa cho bền. Dùng khi thu hoạch lúa, đựng măng, rau rừng.",
-        "note": ""
+        "note": "Người Bru - Vân Kiều có chiếc gùi gắn bó với họ từ lúc trẻ đến khi về già. Chiếc gùi giúp họ có thể chở tất cả những gì cần thiết cho cuộc sống của mình, từ hạt lúa, củ sắn, củ khoai, cho đến thanh củi, thanh tre... Có thể nói chiếc gùi đã giúp cuộc sống người phụ nữ Vân Kiều bớt khó khăn, giúp đôi tay bớt phần mệt mỏi."
       },
       {
-        "name": "Sang",
+        "name": "Xang",
         "sub": "Gùi bốn chân",
         "title": "",
         "text": "Thân chia ba đoạn đều nhau: đoạn trên và đoạn dưới đan lóng mốt khít, đoạn giữa đan mắt cáo. Nẹp dọc chạy từ miệng xuống bốn góc đáy làm thành bốn chân. Dùng chở củi, ngô, sắn, gùi nước đựng trong vỏ bầu khô.",
         "note": ""
       },
       {
-        "name": "A dăng",
-        "sub": "Gùi nhỏ",
+        "name": "Saro",
+        "sub": "Giỏ đựng thóc giống của người Bru-Vân Kiều",
         "title": "",
-        "text": "Loại gùi nhỏ, gọn và nhẹ, dùng mang những thứ lặt vặt.",
-        "note": ""
+        "text": "Loại gùi nhỏ, gọn và nhẹ, dùng mang những thứ lặt vặt. Giỏ đựng thóc giống là loại giỏ nhỏ, hình trụ, cao khoảng 18cm, được đan bằng với kỹ thuật lóng mốt. Miệng giỏ tròn, được cạp và tết cầu kỳ bằng dây mây. Đế giỏ thấp, hình vuông với các cạnh là loại mây to được uốn võng vào phía trong. Người ta kết dây mây tạo thành hình tam giác cân ở bốn góc để vừa gắn chặt đế với thân giỏ, vừa tạo đồ án trang trí khá đẹp mắt. Quai đeo duy nhất được tết từ dây mây rồi luồn cố định vào khe giữa đế giỏ và đáy giỏ.",
+        "note": "Giỏ đựng thóc giống là một trong những sản phẩm đan lát của nam giới Bru-Vân Kiều. Đôi khi, người ta dùng nó để đựng thuốc, trầu khi tiếp khách song chủ yếu phụ nữ Bru-Vân Kiều sử dụng loại giỏ này để đựng thóc giống khi gieo hạt trên nương. Họ quàng quai giỏ chéo qua vai, để giỏ ở tầm ngang hông sao cho vừa tầm tay lấy thóc giống tra vào các lỗ trên đất."
       },
       {
-        "name": "Pa điền",
-        "sub": "Mâm mây",
+        "name": "Pa điền xang",
+        "sub": "Pa-điền-xang: Chiếc mâm lễ nghĩa của người Bru - Vân Kiều",
         "title": "",
-        "text": "Mâm đan bằng mây để dọn cơm. Đan một chiếc mất nhiều ngày, chưa kể thời gian vào rừng lấy mây. Kiểu đan chữ V khó nhất nhưng làm mâm chắc hơn.",
-        "note": ""
+        "text": "Đan pa-điền-xang cần nhiều thời gian và kỳ công thì phải là người đan lát giỏi nhất. a-điền-xang có phần đáy và phần thân tách biệt nên khi đan nghệ nhân phải thật khéo léo bẻ góc, uốn cong nan xương cũng như tạo hoa văn cho từng phần. Phần thân mâm được đan lóng đôi, khi đan xong sẽ thấy nan dọc, nan kép dính chéo vào nhau một cách kín kẽ. Còn phần đáy thì sử dụng kỹ thuật đan lồng bao gồm các nan ngang, nan chéo cắm chồng lên nhau tạo thành những hoa văn hình thoi đều tắp.",
+        "note": "Pa-điền-xang được sử dụng để bày thức ăn trong bữa cơm, bày mâm cỗ trong các dịp lễ hội, đặc biệt hơn hết là bày sính lễ trong ngày cưới của người Bru - Vân Kiều. Trong ngày cưới, lễ vật của nhà trai mang đến nhà gái nhất thiết phải có chiếc nồi đồng, thanh kiếm và thỏi bạc nén được chưng trên pa-điền-xang. Sau nghi thức trao sính lễ của nhà trai cho nhà gái thì đôi nam thanh nữ tú được mọi người xác tín thành vợ thành chồng."
       },
       {
         "name": "Ưk khău",
         "sub": "Đồ đựng xôi",
         "title": "",
-        "text": "Giỏ đan có nắp để đựng xôi, giữ cơm dẻo và ấm.",
-        "note": ""
+        "text": "Giỏ đan có nắp để đựng xôi, giữ cơm dẻo và ấm. Giỏ được chế tác hoàn toàn từ các loại cây mây, tre, nứa hoặc lùng lấy trên rừng, qua bàn tay chẻ nan và đan lát tỉ mỉ của các nghệ nhân trong bản",
+        "note": "Thường được sử dụng đựng cơm nếp khi đi nương, đi rừng hoặc dùng các trong bữa ăn gia đình và lễ hội. "
       },
       {
         "name": "A đư",
-        "sub": "Bao đựng dao",
+        "sub": "Chiếc vỏ (bao) đan bằng mây tre dùng để đựng dao, rựa đi rừng truyền thống của người Bru - Vân Kiều.",
         "title": "",
-        "text": "Bao đan để đựng dao, mang theo khi vào rừng.",
+        "text": "Đây là vật bất ly thân của nam giới và người dân mỗi khi lên nương, phát rẫy hay băng rừng.",
         "note": ""
       },
       {
         "name": "Tà ving",
         "sub": "Sàng",
         "title": "",
-        "text": "Sàng đan mặt phẳng, dùng sàng gạo, phơi nông sản.",
-        "note": ""
+        "text": "Là chiếc mẹt đan bằng mây tre dùng để sàng, sảy nông sản truyền thống của người Bru - Vân Kiều",
+        "note": "Đây là vật dụng gia đình không thể thiếu của bà con vùng Lìa sau mỗi mùa thu hoạch."
       },
       {
-        "name": "A điền",
-        "sub": "Hộp đựng cơm đi rừng",
+        "name": "",
+        "sub": "",
         "title": "",
-        "text": "Hộp đan có nắp, đựng cơm mang theo khi lên rẫy, vào rừng.",
+        "text": "",
         "note": ""
       },
       {
@@ -215,8 +215,8 @@
     ],
     "baoton_title": "Gìn giữ, bảo tồn và phát huy nghề đan",
     "baoton_text": "Lớp truyền nghề, hoạt động ở bản làng, ở trường và những cách đưa đồ đan vào cuộc sống hôm nay.",
-    "project_title": "Dự án nghiên cứu khoa học",
-    "project_text": "Trường THPT A Túc, Quảng Trị.",
+    "project_title": "Dự án gìn giữ, bảo tồn và phát huy giá trị truyền thống của người đồng bào Bru - Vân Kiều",
+    "project_text": "",
     "sources": [
       {
         "title": "Tà anh khuất dần trên đỉnh núi, Báo SGGP",
