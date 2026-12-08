@@ -42,11 +42,23 @@ window.Media = (() => {
     }
   }
 
+  /* Link ảnh dùng trực tiếp được trong thẻ <img> */
+  function imgSrc(u) {
+    u = String(u || "").trim(); if (!ok(u)) return null;
+    const d = drive(u); if (d) return `https://lh3.googleusercontent.com/d/${d}=w1600`;
+    const y = yt(u); if (y) return `https://i.ytimg.com/vi/${y}/hqdefault.jpg`;
+    if (isPhotos(u)) return null;
+    return u;
+  }
+  /* Ảnh 2 và ảnh 3 của một tư liệu */
+  const extras = it => [it.url2, it.url3].map(imgSrc).filter(Boolean);
+  const photos = it => { const ex = extras(it); return ex.length ? `<div class="pgrid">${ex.map((s, k) => `<img src="${esc(s)}" data-full="${esc(s)}" alt="${esc(it.title || "")} (ảnh ${k + 2})" loading="lazy" referrerpolicy="no-referrer">`).join("")}</div>` : ""; };
+
   function card(it) {
     const u = String(it.url || "").trim();
     const t = type(u, it.kind);
     const showLink = ok(u) && t !== "photos" && t !== "link";
-    return `<article class="item">${view(it)}
+    return `<article class="item">${view(it)}${photos(it)}
       <div class="body">${it.tag ? `<span class="tag">${esc(it.tag)}</span>` : ""}
         <h3>${esc(it.title)}</h3>${it.desc ? `<p>${esc(it.desc)}</p>` : ""}
         ${showLink || (cover(it) && ok(u)) ? `<a class="more" href="${esc(u)}" target="_blank" rel="noopener">Mở trên ${where(u)}</a>` : ""}
@@ -54,5 +66,5 @@ window.Media = (() => {
   }
   const cover = it => ok(it.cover);
 
-  return { esc, ok, type, view, card, KIND };
+  return { esc, ok, type, view, card, photos, imgSrc, isPhotos, KIND };
 })();

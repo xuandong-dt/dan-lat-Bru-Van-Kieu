@@ -49,6 +49,10 @@ Bản nháp được giữ trong trình duyệt cho đến khi bấm "Bỏ bản
 
 Với video dài hoặc phỏng vấn, nên đưa lên YouTube (có thể để chế độ "Không công khai").
 
+## Mỗi tư liệu có 1 đến 3 ảnh
+
+Trong ô thêm tư liệu có 3 ô link: **Ảnh 1 hoặc video** (bắt buộc), **Ảnh 2** và **Ảnh 3** (không bắt buộc). Ảnh 2, ảnh 3 phải là link của một ảnh (địa chỉ hình ảnh Google Photos hoặc link file Google Drive), không dùng link album. Khi khách bấm vào sản phẩm trong phòng 3D, thẻ thông tin hiện đủ các ảnh, bấm vào ảnh để phóng to.
+
 ## Gắn tư liệu vào bục trong phòng 3D
 
 Ở trang quản lý, mục **Phòng trưng bày 3D**, ô **Nhóm** ghi đúng tên món đồ (có danh sách gợi ý): A chọi, Sang, A dăng, Pa điền xang, Ưk khău, A đư, Tà ving, A điền. Ảnh, video sẽ hiện trong thẻ thông tin khi khách đến bục đó. Tư liệu có Nhóm khác sẽ hiện ở bước Kết luận.

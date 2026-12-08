@@ -62,7 +62,7 @@ window.SiteData.then(d => {
 document.addEventListener("click", e => {
   const b = e.target.closest("button.chip");
   if (b) { const pg = b.closest(".page").id.slice(2); filter[pg] = b.dataset.f; render(pg); return; }
-  const img = e.target.closest(".media img[data-full]");
+  const img = e.target.closest(".media img[data-full], .pgrid img[data-full]");
   if (img) { const lb = document.getElementById("lb"); lb.querySelector("img").src = img.dataset.full; lb.querySelector("img").alt = img.alt; lb.classList.add("on"); lb.querySelector("button").focus(); return; }
   if (e.target.closest("#lb")) document.getElementById("lb").classList.remove("on");
 });

@@ -158,7 +158,7 @@ export async function start(root) {
       ${s.sub ? `<span class="tag">${esc(s.sub)}</span>` : ""}<h2>${esc(s.title || s.name)}</h2>
       ${window.Content.paras(s.text)}${s.note ? `<div class="note">${window.Content.paras(s.note)}</div>` : ""}
       ${canSpeak ? `<button class="btn small ghost" id="speak">Nghe thuyết minh</button>` : ""}
-      ${s.id === "intro" ? "" : med.length ? med.map(x => `<figure>${view(x)}<figcaption><b>${esc(x.title)}</b>${x.desc ? " " + esc(x.desc) : ""}</figcaption></figure>`).join("") : `<p class="note">${s.id === "end" ? "Chưa có tư liệu nào khác." : "Chưa có ảnh, video cho món này. Thêm ở trang Quản lý tư liệu, ô Nhóm ghi “" + esc(s.name) + "”."}</p>`}`;
+      ${s.id === "intro" ? "" : med.length ? med.map(x => `<figure>${view(x)}${window.Media.photos(x)}<figcaption><b>${esc(x.title)}</b>${x.desc ? " " + esc(x.desc) : ""}</figcaption></figure>`).join("") : `<p class="note">${s.id === "end" ? "Chưa có tư liệu nào khác." : "Chưa có ảnh, video cho món này. Thêm ở trang Quản lý tư liệu, ô Nhóm ghi “" + esc(s.name) + "”."}</p>`}`;
     info.scrollTop = 0;
   };
   speechSynthesis?.addEventListener?.("voiceschanged", renderInfo);
@@ -183,7 +183,7 @@ export async function start(root) {
   info.addEventListener("click", e => {
     if (e.target.id === "fold") { const c = info.classList.toggle("folded"); e.target.textContent = c ? "Mở thẻ" : "Thu gọn"; e.target.setAttribute("aria-expanded", !c); }
     if (e.target.id === "speak") { const s = STATIONS[cur]; const u = new SpeechSynthesisUtterance((s.title || s.name) + ". " + String(s.text || "").replace(/\*\*/g, "")); u.lang = "vi-VN"; u.voice = viVoice(); speechSynthesis.cancel(); speechSynthesis.speak(u); }
-    const img = e.target.closest(".media img[data-full]");
+    const img = e.target.closest(".media img[data-full], .pgrid img[data-full]");
     if (img) { const lb = document.getElementById("lb"); if (lb) { lb.querySelector("img").src = img.dataset.full; lb.classList.add("on"); } }
   });
   addEventListener("keydown", e => { if (location.hash !== "#san-pham" || /input|textarea|select/i.test(e.target.tagName)) return; if (e.key === "ArrowRight") go(cur + 1); if (e.key === "ArrowLeft") go(cur - 1); });

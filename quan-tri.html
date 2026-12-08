@@ -47,7 +47,9 @@
         </div>
         <p class="note" id="tag-hint" style="margin:-4px 0 0">Ở phòng 3D, ô Nhóm ghi đúng tên món đồ (chọn trong danh sách gợi ý) thì tư liệu sẽ hiện ở bục của món đó. Nhóm khác tên sẽ hiện ở bước Kết luận.</p>
         <label>Tiêu đề<input id="f-title" maxlength="120"></label>
-        <label>Đường link<input id="f-url" type="url" inputmode="url" placeholder="https://"></label>
+        <label>Ảnh 1 hoặc video (bắt buộc)<input id="f-url" type="url" inputmode="url" placeholder="https://"></label>
+        <label>Ảnh 2 (không bắt buộc)<input id="f-url2" type="url" inputmode="url" placeholder="https://"></label>
+        <label>Ảnh 3 (không bắt buộc)<input id="f-url3" type="url" inputmode="url" placeholder="https://"></label>
         <label>Ảnh bìa (chỉ cần khi link là album Google Photos)<input id="f-cover" type="url" inputmode="url" placeholder="https://lh3.googleusercontent.com/…"></label>
         <label>Mô tả ngắn<textarea id="f-desc" maxlength="600"></textarea></label>
         <p class="err" id="f-err"></p>
@@ -100,11 +102,11 @@ const renderList = () => {
   if (pg === "noi-dung" && !$("cedit").childElementCount) renderContent();
   $("tag-hint").hidden = pg !== "san-pham"; F("tag").setAttribute("list", pg === "san-pham" ? "sp-list" : "");
 };
-const formData = () => ({ page: pg, kind: F("kind").value, tag: F("tag").value.trim(), title: F("title").value.trim(), url: F("url").value.trim(), cover: F("cover").value.trim(), desc: F("desc").value.trim() });
+const formData = () => ({ page: pg, kind: F("kind").value, tag: F("tag").value.trim(), title: F("title").value.trim(), url: F("url").value.trim(), url2: F("url2").value.trim(), url3: F("url3").value.trim(), cover: F("cover").value.trim(), desc: F("desc").value.trim() });
 const preview = () => { const d = formData(); $("preview").innerHTML = d.url ? card({ ...d, title: d.title || "Tiêu đề" }) : `<div class="empty">Dán link để xem trước.</div>`; };
-const fill = it => { editing = it ? items.indexOf(it) : null; $("ftitle").textContent = it ? "Sửa tư liệu" : "Thêm tư liệu"; F("kind").value = it?.kind || "photo"; F("tag").value = it?.tag || ""; F("title").value = it?.title || ""; F("url").value = it?.url || ""; F("cover").value = it?.cover || ""; F("desc").value = it?.desc || ""; F("err").textContent = ""; preview(); };
+const fill = it => { editing = it ? items.indexOf(it) : null; $("ftitle").textContent = it ? "Sửa tư liệu" : "Thêm tư liệu"; F("kind").value = it?.kind || "photo"; F("tag").value = it?.tag || ""; F("title").value = it?.title || ""; F("url").value = it?.url || ""; F("url2").value = it?.url2 || ""; F("url3").value = it?.url3 || ""; F("cover").value = it?.cover || ""; F("desc").value = it?.desc || ""; F("err").textContent = ""; preview(); };
 
-["kind", "tag", "title", "url", "cover", "desc"].forEach(k => F(k).addEventListener("input", () => {
+["kind", "tag", "title", "url", "url2", "url3", "cover", "desc"].forEach(k => F(k).addEventListener("input", () => {
   if (k === "url" && editing === null) { const u = F("url").value; if (/youtu\.?be/i.test(u)) F("kind").value = "video"; else if (/googleusercontent|photos\.app|photos\.google/i.test(u)) F("kind").value = "photo"; }
   preview();
 }));
@@ -113,10 +115,14 @@ $("f").addEventListener("submit", e => {
   const d = formData();
   if (!d.title) { F("err").textContent = "Hãy nhập tiêu đề."; return; }
   if (!/^https:\/\//i.test(d.url)) { F("err").textContent = "Link cần bắt đầu bằng https://"; return; }
+  for (const [k, n] of [["url2", 2], ["url3", 3]]) {
+    if (d[k] && !/^https:\/\//i.test(d[k])) { F("err").textContent = `Link ảnh ${n} cần bắt đầu bằng https://`; return; }
+    if (d[k] && window.Media.isPhotos(d[k])) { F("err").textContent = `Ảnh ${n} cần là link một ảnh, không phải link album. Mở ảnh, bấm chuột phải, chọn “Sao chép địa chỉ hình ảnh”.`; return; }
+  }
   if (d.cover && !/^https:\/\//i.test(d.cover)) { F("err").textContent = "Link ảnh bìa cần bắt đầu bằng https://"; return; }
   Object.keys(d).forEach(k => { if (d[k] === "") delete d[k]; });
   d.page = pg;
-  if (editing !== null && items[editing]) items[editing] = { ...items[editing], ...d, cover: d.cover, tag: d.tag, desc: d.desc };
+  if (editing !== null && items[editing]) items[editing] = { ...items[editing], ...d, url2: d.url2, url3: d.url3, cover: d.cover, tag: d.tag, desc: d.desc };
   else items.push({ id: "t" + Date.now().toString(36), ...d });
   items = items.map(x => JSON.parse(JSON.stringify(x)));
   save(); fill(null); renderList(); status("Đã lưu vào bản nháp. Nhớ sao chép data.json lên GitHub.");
